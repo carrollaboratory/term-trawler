@@ -178,7 +178,7 @@ The source vocabulary files or URLs may need to be periodically updated.
 
 The CDCREC vocabulary was previously downloaded from the
 [CDC Public Health Information Network Vocabulary Access and Distribution System (PHIN VADS)](https://phinvads.cdc.gov/vads/ViewCodeSystem.action?id=2.16.840.1.113883.6.238#)
-page. PHIN has since sunsetted the system and the CDCREC vocabulary is no longer available via a URL download. A local copy has been saved for use in the repository at `fhir/cdc-rec.json` and the file location has been indicated  in the `dev.yaml` config file. A new copy of the vocabulary will need to be obtained when there is an update. 
+page. PHIN has since sunsetted the system and the CDCREC vocabulary is no longer available via a URL download. A local copy of the vocabulary, version 1.4, has been saved for use in the repository at `fhir/cdc-rec.json` and the file location has been indicated in the `dev.yaml` config file. A new copy of the vocabulary will need to be obtained when there is an update. 
 
 ### OMIM
 If the OMIM vocabulary `owl_file` is out of date and needs to be updated, it can be found on the [BioPortal](https://bioportal.bioontology.org/ontologies/OMIM). The source URL for the OWL file can be obtained by right clicking the download link on the page and copying the link address.
