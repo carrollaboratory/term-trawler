@@ -9,7 +9,7 @@ vocabularies:
     prefix: "CDCREC"
     fhir_system: "urn:oid:2.16.840.1.113883.6.238"
     vocabulary_uri: "https://cdc.gov#[code]"
-    source_filename: "https://phinvads.cdc.gov/baseStu3/CodeSystem/2.16.840.1.113883.6.238"
+    source_filename: "fhir/cdc-rec.json"
     source_type: "FHIR"
   - vocabulary_id: "administrative-gender"
     vocabulary_name: "AdministrativeGender"
